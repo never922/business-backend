@@ -1,0 +1,26 @@
+[project]
+name = "foundever-interview-assignment"
+version = "0.0.1"
+requires-python = ">=3.12"
+description = "FoundEver Take-home Interview Assignment"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlalchemy>=2.0",
+    "asyncpg",
+    "pydantic",
+    "pydantic-settings",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "aiosqlite",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
